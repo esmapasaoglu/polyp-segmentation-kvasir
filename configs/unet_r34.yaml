@@ -1,0 +1,26 @@
+# Unet + ResNet-34 (ImageNet ön eğitimli) kodlayıcı
+name: unet_r34
+seed: 42
+output_dir: runs
+
+data:
+  root: data/Kvasir-SEG
+  split_dir: splits
+  image_size: 256
+  num_workers: 2
+
+model:
+  arch: Unet
+  encoder: resnet34
+  encoder_weights: imagenet
+
+train:
+  epochs: 40
+  batch_size: 8
+  lr: 3.0e-4
+  encoder_lr: 1.0e-4
+  weight_decay: 1.0e-4
+  dice_weight: 0.5
+  amp: true
+  early_stop_patience: 10
+  threshold: 0.5
