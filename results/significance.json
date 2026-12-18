@@ -1,0 +1,30 @@
+{
+  "a": "unet_r34_cpu",
+  "b": "unetpp_r34_cpu",
+  "mean_dice_diff_b_minus_a": 0.0004,
+  "bootstrap_ci95": [
+    -0.0154,
+    0.0145
+  ],
+  "wilcoxon_p": 0.1985,
+  "b_better_on": 59,
+  "n": 100,
+  "by_size": {
+    "unet_r34_cpu": {
+      "small_n": 18,
+      "small_dice": 0.8739,
+      "large_n": 82,
+      "large_dice": 0.8958,
+      "median_dice": 0.9445,
+      "dice_below_0.5": 3
+    },
+    "unetpp_r34_cpu": {
+      "small_n": 18,
+      "small_dice": 0.8997,
+      "large_n": 82,
+      "large_dice": 0.8905,
+      "median_dice": 0.9461,
+      "dice_below_0.5": 3
+    }
+  }
+}

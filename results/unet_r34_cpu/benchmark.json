@@ -1,0 +1,8 @@
+{
+  "model": "Unet / resnet34",
+  "params_millions": 24.44,
+  "input": "1x3x224x224",
+  "device": "CPU (Intel64 Family 6 Model 142 Stepping 12, GenuineIntel, 4 iş parçacığı)",
+  "latency_ms_median": 172.67,
+  "fps": 5.8
+}
