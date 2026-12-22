@@ -1,0 +1,15 @@
+# Güvenilirlik analizi (scripts/reliability). Checkpoint'ler scripts/train.py çıktısıdır.
+data_root: data/Kvasir-SEG
+split_dir: splits
+image_size: 224
+checkpoints:            # topluluk (ensemble) üyeleri; ilki "dağıtılan" tek modeldir
+  unet: runs/unet_r34_cpu/best.pth
+  unetpp: runs/unetpp_r34_cpu/best.pth
+corruptions: [motion_blur, low_light, gaussian_noise, specular]
+severities: [1, 2, 3]
+cache_dir: cache/reliability
+results_dir: results/reliability
+figures_dir: docs/figures/reliability
+seed: 0
+failure_dice: 0.8       # bu değerin altındaki Dice "başarısız segmentasyon" sayılır
+target_coverage: 0.8    # ret eşiği doğrulama kümesinde bu kapsamaya göre seçilir
